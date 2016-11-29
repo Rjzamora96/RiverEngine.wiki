@@ -22,3 +22,6 @@ Double clicking on a scene will allow you to open it and edit the entities curre
 # Script Creation
 Script -> New Script
 This will allow you to create a new script file, you just need to choose the directory where you would like to create it, and give it a name. It will then open a new script file in the editor.
+
+# Script Loading
+Double clicking on a script will open up the script in the editor and allow you to change the script however you please.
