@@ -1,0 +1,3 @@
+Scripts have 3 required functions, an Initialize function, an Update function, and an OnMessage function. The initialize function is called only once shortly after the object is created. The Update function occurs every single frame, the variable dt is the time in between frames. The OnMessage function occurs whenever the parent entity is sent a message, the id can be used to determine what kind of message it is, the message contains information about the even if there are any, and the sender is the component which sent the message.
+
+Component.Property("property_name", value) can be used to create properties for the component, these can be edited from the editor and can also be used as though they were variables.
